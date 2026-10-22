@@ -8,6 +8,7 @@ profile:
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
+    <p>Photo credit: Niclas Look</p>
     <p>MPIWG-IMPRS</p>
     <p>Boltzmanstrasse 22</p>
     <p>Berlin, 14195</p>
